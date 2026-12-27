@@ -1,0 +1,40 @@
+
+# ==============================
+# XILINX VIVADO
+# ==============================
+
+.Xil/
+.cache/
+.hw/
+.ip_user_files/
+*.jou
+*.log
+*.str
+*.wdb
+*.vcd
+*.pb
+*.backup.*
+
+# Generated Vivado directories
+**/runs/
+**/.Xil/
+**/.cache/
+
+# ==============================
+# XILINX VITIS
+# ==============================
+
+.metadata/
+.sdk/
+**/Debug/
+**/Release/
+*.elf
+*.map
+
+# ==============================
+# OPERATING SYSTEM
+# ==============================
+
+.DS_Store
+Thumbs.db
+desktop.ini

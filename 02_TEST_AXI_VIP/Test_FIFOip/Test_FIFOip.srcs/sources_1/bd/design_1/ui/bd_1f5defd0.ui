@@ -1,0 +1,23 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"1.25",
+   "Default View_TopLeft":"-234,-108",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.0r6  2020-01-29 bk=1.5227 VDI=41 GEI=36 GUI=JA:10.0 non-TLS
+#  -string -flagsOSRD
+preplace port port-id_aclk_0 -pg 1 -lvl 0 -x -80 -y 0 -defaultsOSRD
+preplace port port-id_aresetn_0 -pg 1 -lvl 0 -x -80 -y 30 -defaultsOSRD
+preplace port port-id_irq_0 -pg 1 -lvl 3 -x 490 -y 40 -defaultsOSRD
+preplace inst axi_vip_0 -pg 1 -lvl 1 -x 110 -y 20 -defaultsOSRD
+preplace inst fifo_ip_0 -pg 1 -lvl 2 -x 380 -y 40 -defaultsOSRD
+preplace netloc aclk_0_1 1 0 2 -60 -50 210
+preplace netloc aresetn_0_1 1 0 2 -60 90 210
+preplace netloc fifo_ip_0_irq 1 2 1 N 40
+preplace netloc axi_vip_0_M_AXI 1 1 1 N 20
+levelinfo -pg 1 -80 110 380 490
+pagesize -pg 1 -db -bbox -sgen -190 -60 570 290
+"
+}
+{
+   "da_clkrst_cnt":"1"
+}
