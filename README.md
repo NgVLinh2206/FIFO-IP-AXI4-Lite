@@ -98,7 +98,6 @@ FIFO-IP-AXI4-Lite/
 | `0x14` | `IRQ_STATUS` | R/W1C | `0x00000000` | `[0]` trạng thái ngắt, ghi `1` để xóa |
 | `0x18` | `FIFO_CTRL` | WO | `0x00000000` | `[0]` reset phần mềm lõi FIFO (tự xóa về `0`) |
 
-> **Lưu ý:** Reset phần mềm qua `FIFO_CTRL` chỉ reset lõi FIFO, không xóa `FIFO_THRESHOLD`, `IRQ_ENABLE` và `IRQ_STATUS`.
 
 ---
 
