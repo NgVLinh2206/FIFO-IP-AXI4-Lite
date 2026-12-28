@@ -8,7 +8,7 @@ Dự án thiết kế và tích hợp **FIFO IP tùy chỉnh (32 × 32-bit)** s�
 - **Interrupt:** Ngắt theo ngưỡng cấu hình (mặc định `24`), hỗ trợ xóa cờ bằng `W1C`, kết nối tới MicroBlaze qua `AXI INTC`.
 - **Hardware Testing:** Kiểm thử trực tiếp trên Arty A7-35T — đạt **`25 PASS, 0 FAIL`**.
 
-**Video kiểm tra trên FPGA:** [Google Drive]([https://drive.google.com/drive/folders/1n_G827bncIJuESl7cBkz7KnYcLCFHUaW?usp=drive_link](https://drive.google.com/drive/folders/1n_G827bncIJuESl7cBkz7KnYcLCFHUaW?usp=drive_link))
+**Video kiểm tra trên FPGA:** [Google Drive]([https://drive.google.com/drive/folders/1n_G827bncIJuESl7cBkz7KnYcLCFHUaW?usp=drive_link](https://drive.google.com/drive/folders/1n_G827bncIJuESl7cBkz7KnYcLCFHUaW?usp=drive_link)
 
 ---
 
