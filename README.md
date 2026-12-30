@@ -66,7 +66,10 @@ FIFO-IP-AXI4-Lite/
 └── 05_CUSTOM_IP/                # Custom FIFO IP (IP Repository)
     └── fifo_ip_1_0/
         ├── hdl/
+        │   ├── fifo_ip_v1_0.vhd
+        │   └── fifo_ip_v1_0_S_AXI.vhd
         ├── src/
+        │   └── fifo_core.vhd
         ├── drivers/
         ├── example_designs/
         └── component.xml
